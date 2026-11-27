@@ -1,2 +1,3 @@
 # plataforma-adocao-animal
-um sistema de adoção de animais com uma experiência de descoberta inspirada no Pinterest e uma dinâmica de interesse mútuo semelhante ao match de aplicativos de relacionamento.
+
+Um sistema de adoção de animais com uma experiência de descoberta inspirada no Pinterest e uma dinâmica de interesse mútuo semelhante ao match de aplicativos de relacionamento.
