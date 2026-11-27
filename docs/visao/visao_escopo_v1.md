@@ -1,6 +1,8 @@
 # Pet Match — Visão do Produto e Declaração de Escopo
 
-Versão consolidada da documentação conceitual
+**Versão 1.0 | 27/11/2026 | Escopo conceitual aprovado**
+
+Base: documento consolidado anterior e decisões aprovadas nas entrevistas de concepção do Pet Match. A numeração preserva o sumário geral do projeto; os capítulos 2, 3 e 5–7 pertencem a etapas posteriores.
 
 ## 1. Visão Geral do Produto
 
@@ -227,7 +229,7 @@ A apresentação de anúncios deverá respeitar a experiência dos usuários, a 
 
 Na finalização da adoção, eventuais anúncios deverão ser dispensáveis, sem impedir a conclusão.
 
-A estratégia publicitária deverá evitar a criação de barreiras que comprometam o processo de adoção ou a utilização das funcionalidades essenciais.
+A estratégia publicitária deverá evitar a criação de barreiras que comprometam o processo de adoção ou a utilização das funcionalidades essenciais. Futuramente, poderá haver publicidade dispensável na finalização da adoção, sem bloquear o processo. O MVP não terá publicidade.
 
 #### 1.6.4. Assinaturas premium
 
@@ -316,7 +318,7 @@ A seleção de anunciantes, patrocinadores e parceiros comerciais deverá respei
 
 Será proibida a veiculação de anúncios destinados à compra e venda de animais, bem como de conteúdos que incentivem a exploração, o abandono ou os maus-tratos.
 
-As oportunidades comerciais deverão ser avaliadas considerando sua compatibilidade com a missão, a visão e os princípios do sistema.
+As oportunidades comerciais deverão ser avaliadas considerando sua compatibilidade com a missão, a visão e os princípios do Pet Match.
 
 A obtenção de receita não deverá justificar práticas contrárias à proteção e ao bem-estar animal.
 
@@ -355,6 +357,7 @@ A incorporação de outras espécies, mecanismos avançados de comunicação, in
 - Comunicação: chat interno, histórico de mensagens, notificações, bloqueio, denúncias e compartilhamento voluntário de contatos entre adultos.
 - Adoção: seleção do adotante, orientação e modelo de termo de responsabilidade, formalização externa, confirmação bilateral, lembretes, tratamento de pendências, devolução responsável e reinserção na galeria.
 - Segurança e moderação: denúncias de perfis, anúncios e mensagens, identificação preventiva de possíveis irregularidades, análise humana e medidas administrativas.
+- Acompanhamento básico pós-adoção: painel privado de animais adotados, solicitação manual de notícias, notificação e resposta pelo chat.
 - Interface web responsiva para dispositivos móveis.
 
 #### 4.1.2. Funcionalidades futuras
@@ -364,7 +367,7 @@ A incorporação de outras espécies, mecanismos avançados de comunicação, in
 - Recomendações personalizadas, formulário avançado de compatibilidade e sugestões diárias.
 - Publicidade, assinaturas premium, parcerias e contribuições voluntárias.
 - Verificação de protetores, ONGs e abrigos e programa de apoio aos protetores.
-- Acompanhamento pós-adoção, feedback privado e indicadores de confiança.
+- Acompanhamento pós-adoção avançado (lembretes automáticos, fotografias, agenda e relatórios), feedback privado e indicadores de confiança.
 - Módulo de animais perdidos e encontrados e demais iniciativas de proteção animal.
 - Ferramentas avançadas de gestão institucional.
 - Recursos avançados de comunicação e moderação.
@@ -416,7 +419,7 @@ Os filtros iniciais compreenderão espécie, sexo, faixa etária, porte, região
 
 Não serão disponibilizadas avaliações públicas por estrelas entre adotantes e protetores.
 
-Em versões futuras, poderão ser implementados mecanismos de feedback privado, indicadores de confiança e acompanhamento do bem-estar animal.
+Em versões futuras, poderão ser implementados mecanismos de feedback privado, indicadores de confiança e acompanhamento avançado do bem-estar animal.
 
 **Confirmação pendente da adoção**
 
@@ -444,7 +447,7 @@ As publicações estarão sujeitas às regras da plataforma, aos mecanismos de d
 
 A quantidade de manifestações de interesse recebidas por um animal não será divulgada publicamente.
 
-Essa informação estará disponível exclusivamente ao responsável pelo respectivo animal, auxiliando na gestão e avaliação dos potenciais adotantes.
+A quantidade, identidade e composição da lista de interessados e dos matches permanecem privadas em qualquer situação do animal. O protetor responsável pode consultá-las; a moderação terá acesso restrito quando justificado. O adotante consulta somente o próprio interesse.
 
 **Ordenação da galeria**
 
@@ -462,7 +465,7 @@ A utilização indevida dessa sinalização estará sujeita à moderação.
 
 ### 4.2. Perfis de usuários
 
-O sistema possuirá diferentes perfis funcionais, definidos de acordo com as responsabilidades, necessidades e permissões de cada usuário.
+O Pet Match possuirá diferentes perfis funcionais, definidos de acordo com as responsabilidades, necessidades e permissões de cada usuário.
 
 Uma mesma conta poderá desempenhar os papéis de adotante e protetor, permitindo a alternância entre os respectivos ambientes de utilização.
 
@@ -610,7 +613,7 @@ O protetor poderá aceitar ou recusar interesses, com justificativa opcional, e 
 
 #### 4.3.5. Comunicação interna e segurança das interações
 
-O sistema disponibilizará, desde sua versão inicial (MVP), um sistema interno de comunicação entre adotantes e protetores, habilitado após a ocorrência de um match.
+O Pet Match disponibilizará, desde sua versão inicial (MVP), um sistema interno de comunicação entre adotantes e protetores, habilitado após a ocorrência de um match.
 
 O sistema terá como finalidade facilitar a comunicação entre as partes, preservar a privacidade dos usuários e contribuir para a identificação e prevenção de práticas contrárias aos princípios da plataforma.
 
@@ -648,7 +651,7 @@ A quantidade e a identidade dos interessados, os matches realizados e a composi�
 
 Cada adotante terá acesso exclusivamente às informações relacionadas ao seu próprio interesse e processo de adoção.
 
-A lista não estabelecerá prioridade obrigatória por ordem de chegada, preservando a autonomia do protetor na avaliação dos potenciais adotantes.
+A lista não terá posições individuais nem prioridade por ordem de chegada, preservando a autonomia do protetor. Será permitido apenas um processo de adoção ativo por animal, sem limitar os matches simultâneos.
 
 #### 4.3.7. Alteração das condições de adoção
 
@@ -700,45 +703,305 @@ O antigo protetor não será obrigado a acolher novamente o animal. A transferê
 
 Os usuários poderão denunciar anúncios, perfis e mensagens. As ocorrências serão analisadas por moderação humana, com medidas proporcionais às evidências. Suspensões preventivas deverão ser justificadas, registradas e sujeitas a revisão e contestação.
 
-### 4.3.14. Comunicação após a adoção
+#### 4.3.14. Comunicação após a adoção
 
-Após a confirmação bilateral da adoção, o chat interno entre o protetor e o adotante definitivo permanecerá disponível, permitindo a continuidade da comunicação e facilitando o acompanhamento do bem-estar do animal.
+Após a confirmação bilateral, o chat entre o protetor e o adotante definitivo permanecerá disponível para acompanhamento, sujeito a bloqueio, segurança e à política de retenção. Os chats com os demais interessados serão arquivados, preservando o histórico conforme a política de retenção de dados. O arquivamento não impedirá a análise de denúncias devidamente justificadas.
 
-As conversas com os demais interessados serão arquivadas, preservando-se o histórico conforme as políticas de privacidade, segurança e retenção de dados da plataforma.
+#### 4.3.15. Acompanhamento básico pós-adoção
 
-O arquivamento não impedirá a análise de eventuais denúncias, respeitando as permissões administrativas e os requisitos legais aplicáveis.
+O protetor terá uma seção privada de animais adotados em seu painel, com histórico de adoção e opção de solicitar manualmente notícias sobre cada animal. O adotante receberá uma notificação e poderá responder pelo chat, incluindo informações sobre saúde, adaptação e bem-estar. As partes poderão combinar visitas pelo chat, conforme os compromissos acordados, sem acesso automático à residência ou localização. Frequência das solicitações e prevenção de assédio serão detalhadas posteriormente. Lembretes periódicos automáticos, fotografias no chat, agenda e relatórios ficam para versões futuras.
 
-### 4.3.15. Acompanhamento básico pós-adoção
+#### 4.3.16. Registro e divulgação de adoções bem-sucedidas
 
-O protetor poderá consultar, em seu ambiente privado, os animais anteriormente cadastrados que tiveram suas adoções concluídas.
+As adoções serão registradas desde o MVP, distinguindo confirmações bilaterais de resoluções administrativas, para preservar o histórico e permitir indicadores futuros. Uma galeria pública de histórias de adoção ficará para versões futuras, condicionada à autorização dos envolvidos.
 
-A plataforma permitirá que o protetor solicite atualizações sobre a situação do animal, notificando o adotante sobre o interesse em conhecer suas condições de saúde, adaptação, cuidados e bem-estar.
+### 4.4. Tabela de Backlog do Produto
 
-O adotante poderá responder às solicitações por meio do chat interno, mantendo a comunicação com o antigo protetor.
+#### 4.4.1. Critérios de priorização
 
-As partes poderão estabelecer previamente condições de acompanhamento pós-adoção, incluindo a comunicação periódica, o compartilhamento de informações e a realização de visitas acordadas.
+MoSCoW: M (Must have) — indispensável ao lançamento; S (Should have) — importante, com adiamento somente mediante aprovação; C (Could have) — complementar; W (Won't have) — fora do MVP. Os identificadores são estáveis e serão usados para rastreabilidade. A priorização conceitual foi aprovada; critérios individuais de aceitação e dependências serão detalhados em etapa posterior.
 
-O acompanhamento deverá respeitar a privacidade, a segurança e a autonomia dos envolvidos, não conferindo acesso automático à residência ou aos dados de localização do adotante.
+#### 4.4.2. Requisitos funcionais do MVP
 
-A implementação de mecanismos avançados de acompanhamento, lembretes automáticos, registros fotográficos e ferramentas de gestão pós-adoção será considerada em versões futuras.
+**M01 — Autenticação e contas**
 
-### 4.3.16. Registro e divulgação de adoções bem-sucedidas
+| ID     | Requisito funcional                       | Prioridade |
+| ------ | ----------------------------------------- | ---------- |
+| RF-001 | Permitir a criação de contas              | M          |
+| RF-002 | Permitir autenticação de usuários         | M          |
+| RF-003 | Permitir encerramento da sessão           | M          |
+| RF-004 | Confirmar endereço de e-mail              | M          |
+| RF-005 | Permitir recuperação de senha             | M          |
+| RF-006 | Identificar a faixa etária do usuário     | M          |
+| RF-007 | Permitir atualização dos dados da conta   | M          |
+| RF-008 | Permitir solicitação de exclusão da conta | M          |
 
-As adoções concluídas serão registradas desde o MVP, permitindo a preservação do histórico dos animais e a produção futura de indicadores de impacto social.
+**M02 — Perfis e permissões**
 
-Em versões posteriores, a plataforma poderá disponibilizar uma galeria pública de histórias de adoções bem-sucedidas, com a finalidade de incentivar a adoção responsável, conscientizar a sociedade e divulgar os resultados alcançados pelo projeto.
+| ID     | Requisito funcional                                           | Prioridade |
+| ------ | ------------------------------------------------------------- | ---------- |
+| RF-009 | Permitir cadastro progressivo do perfil                       | M          |
+| RF-010 | Permitir alternância entre adotante e protetor                | M          |
+| RF-011 | Permitir preenchimento do perfil de adoção                    | M          |
+| RF-012 | Permitir preenchimento do perfil de protetor                  | M          |
+| RF-013 | Permitir identificação autodeclarada da categoria do protetor | M          |
+| RF-014 | Restringir funcionalidades para menores de idade              | M          |
+| RF-015 | Controlar a visibilidade das informações pessoais             | M          |
+| RF-016 | Disponibilizar perfil público limitado do protetor            | M          |
+| RF-017 | Gerenciar permissões administrativas                          | M          |
 
-A divulgação de fotografias, relatos e informações relacionadas aos envolvidos dependerá da autorização pertinente, respeitando sua privacidade e segurança.
+**M03 — Cadastro e gestão de animais**
 
-### 4.4. Tabela de backlog do produto
+| ID     | Requisito funcional                                            | Prioridade |
+| ------ | -------------------------------------------------------------- | ---------- |
+| RF-018 | Cadastrar manualmente cães e gatos                             | M          |
+| RF-019 | Adicionar fotografias dos animais                              | M          |
+| RF-020 | Registrar características físicas                              | M          |
+| RF-021 | Registrar informações de saúde                                 | M          |
+| RF-022 | Registrar características comportamentais                      | M          |
+| RF-023 | Registrar localização aproximada                               | M          |
+| RF-024 | Definir condições preestabelecidas de adoção                   | M          |
+| RF-025 | Definir condições personalizadas de adoção                     | M          |
+| RF-026 | Publicar automaticamente anúncios elegíveis                    | M          |
+| RF-027 | Editar informações dos animais                                 | M          |
+| RF-028 | Gerenciar a disponibilidade dos animais                        | M          |
+| RF-029 | Sinalizar adoções urgentes mediante justificativa              | M          |
+| RF-030 | Preservar o cadastro e o histórico do animal                   | M          |
+| RF-031 | Orientar sobre a localização de tutores de animais encontrados | M          |
+| RF-032 | Consultar os animais cadastrados no painel privado             | M          |
 
-Pendente de elaboração e priorização.
+**M04 — Descoberta, pesquisa e favoritos**
 
-## Pendências de validação
+| ID     | Requisito funcional                       | Prioridade |
+| ------ | ----------------------------------------- | ---------- |
+| RF-033 | Disponibilizar galeria pública de animais | M          |
+| RF-034 | Apresentar animais em ordem aleatória     | M          |
+| RF-035 | Disponibilizar página detalhada do animal | M          |
+| RF-036 | Permitir pesquisa de animais              | M          |
+| RF-037 | Disponibilizar filtros de pesquisa        | M          |
+| RF-038 | Adicionar animais aos favoritos           | M          |
+| RF-039 | Remover animais dos favoritos             | M          |
+| RF-040 | Consultar coleção privada de favoritos    | M          |
+| RF-041 | Exibir a situação atual da adoção         | M          |
 
-- Pergunta 50: manutenção do chat com o adotante definitivo e arquivamento dos demais após a adoção.
-- Pergunta 51: validação final da lista sem posições ou prioridade por ordem de chegada (regra já descrita no texto enviado).
-- Pergunta 52: galeria futura de histórias de adoção, mediante autorização.
-- Revisão jurídica das políticas de privacidade, participação de menores, retenção de mensagens e modelo de termo de responsabilidade.
-- Definição operacional da moderação.
-- Capítulos 2 e 3 do sumário geral, tecnologias e tabela detalhada de backlog ainda não desenvolvidos.
+**M05 — Interesses e matches**
+
+| ID     | Requisito funcional                                      | Prioridade |
+| ------ | -------------------------------------------------------- | ---------- |
+| RF-042 | Permitir manifestação de interesse                       | M          |
+| RF-043 | Registrar ciência das condições de adoção                | M          |
+| RF-044 | Permitir cancelamento de interesse                       | M          |
+| RF-045 | Consultar interessados privadamente                      | M          |
+| RF-046 | Consultar informações pertinentes do adotante            | M          |
+| RF-047 | Aceitar manifestações de interesse                       | M          |
+| RF-048 | Recusar manifestações de interesse                       | M          |
+| RF-049 | Permitir justificativa opcional de recusa                | M          |
+| RF-050 | Estabelecer match                                        | M          |
+| RF-051 | Permitir múltiplos matches simultâneos                   | M          |
+| RF-052 | Gerenciar lista privada de interessados                  | M          |
+| RF-053 | Receber novos interesses durante um processo de adoção   | M          |
+| RF-054 | Informar a existência de processo de adoção em andamento | M          |
+| RF-055 | Solicitar nova ciência após alteração das condições      | M          |
+
+**M06 — Chat e comunicação**
+
+| ID     | Requisito funcional                                            | Prioridade |
+| ------ | -------------------------------------------------------------- | ---------- |
+| RF-056 | Habilitar chat após o match                                    | M          |
+| RF-057 | Enviar e receber mensagens de texto                            | M          |
+| RF-058 | Consultar histórico de mensagens                               | M          |
+| RF-059 | Listar conversas disponíveis                                   | M          |
+| RF-060 | Identificar mensagens não lidas                                | S          |
+| RF-061 | Permitir compartilhamento voluntário de contatos entre adultos | M          |
+| RF-062 | Permitir denúncia de mensagens e conversas                     | M          |
+| RF-063 | Permitir bloqueio de usuários                                  | M          |
+| RF-064 | Arquivar conversas dos demais interessados após a adoção       | M          |
+| RF-065 | Manter comunicação com o adotante definitivo após a adoção     | M          |
+
+**M07 — Processo de adoção**
+
+| ID     | Requisito funcional                                               | Prioridade |
+| ------ | ----------------------------------------------------------------- | ---------- |
+| RF-066 | Selecionar um adotante entre os interessados                      | M          |
+| RF-067 | Atualizar o animal para a situação de adoção em andamento         | M          |
+| RF-068 | Manter os demais interessados na lista privada                    | M          |
+| RF-069 | Disponibilizar modelo de termo de responsabilidade                | M          |
+| RF-070 | Registrar declaração de formalização do termo por ambas as partes | M          |
+| RF-071 | Registrar confirmação de entrega pelo protetor                    | M          |
+| RF-072 | Registrar confirmação de recebimento pelo adotante                | M          |
+| RF-073 | Concluir adoção mediante confirmação bilateral                    | M          |
+| RF-074 | Retirar animais adotados da galeria                               | M          |
+| RF-075 | Encerrar interesses restantes após a adoção                       | M          |
+| RF-076 | Permitir interrupção do processo de adoção                        | M          |
+| RF-077 | Retomar interesses e matches existentes                           | M          |
+| RF-078 | Gerenciar confirmações pendentes                                  | M          |
+| RF-079 | Permitir devolução responsável sem multa                          | M          |
+| RF-080 | Permitir reinserção do animal na galeria                          | M          |
+| RF-081 | Registrar histórico das adoções e devoluções                      | M          |
+
+**M08 — Acompanhamento pós-adoção**
+
+| ID     | Requisito funcional                                        | Prioridade |
+| ------ | ---------------------------------------------------------- | ---------- |
+| RF-082 | Disponibilizar painel privado de animais adotados          | M          |
+| RF-083 | Consultar histórico individual de adoção                   | M          |
+| RF-084 | Solicitar notícias sobre o animal                          | M          |
+| RF-085 | Notificar o adotante sobre a solicitação de acompanhamento | M          |
+| RF-086 | Permitir resposta às solicitações pelo chat                | M          |
+| RF-087 | Consultar a data da última solicitação de acompanhamento   | S          |
+
+**M09 — Notificações**
+
+| ID     | Requisito funcional                                         | Prioridade |
+| ------ | ----------------------------------------------------------- | ---------- |
+| RF-088 | Notificar o protetor sobre novos interesses                 | M          |
+| RF-089 | Notificar o adotante sobre matches                          | M          |
+| RF-090 | Notificar sobre recusa de interesse                         | M          |
+| RF-091 | Notificar sobre novas mensagens                             | M          |
+| RF-092 | Notificar interessados por e-mail sobre seleção de adotante | M          |
+| RF-093 | Notificar sobre alterações nas condições de adoção          | M          |
+| RF-094 | Notificar sobre disponibilidade restabelecida               | M          |
+| RF-095 | Notificar interessados sobre adoção concluída               | M          |
+| RF-096 | Enviar lembretes de confirmação pendente                    | M          |
+| RF-097 | Disponibilizar central de notificações                      | S          |
+
+**M10 — Segurança e moderação**
+
+| ID     | Requisito funcional                                        | Prioridade |
+| ------ | ---------------------------------------------------------- | ---------- |
+| RF-098 | Permitir denúncia de usuários                              | M          |
+| RF-099 | Permitir denúncia de anúncios                              | M          |
+| RF-100 | Classificar denúncias por motivo                           | M          |
+| RF-101 | Permitir descrição da ocorrência                           | M          |
+| RF-102 | Preservar a identidade do denunciante perante o denunciado | M          |
+| RF-103 | Identificar termos potencialmente suspeitos no chat        | S          |
+| RF-104 | Apresentar alertas preventivos sobre cobranças indevidas   | S          |
+| RF-105 | Aplicar restrições administrativas contra spam e fraude    | M          |
+| RF-106 | Permitir contestação de medidas administrativas            | M          |
+| RF-107 | Orientar sobre denúncias às autoridades competentes        | M          |
+| RF-108 | Prevenir utilização abusiva das solicitações pós-adoção    | M          |
+
+**M11 — Administração**
+
+| ID     | Requisito funcional                                       | Prioridade |
+| ------ | --------------------------------------------------------- | ---------- |
+| RF-109 | Disponibilizar painel administrativo                      | M          |
+| RF-110 | Consultar usuários e anúncios                             | M          |
+| RF-111 | Gerenciar denúncias recebidas                             | M          |
+| RF-112 | Analisar mensagens pertinentes a ocorrências justificadas | M          |
+| RF-113 | Registrar acessos administrativos a informações privadas  | M          |
+| RF-114 | Aplicar advertências                                      | M          |
+| RF-115 | Remover anúncios inadequados                              | M          |
+| RF-116 | Suspender preventivamente contas e anúncios               | M          |
+| RF-117 | Aplicar suspensões e banimentos após análise              | M          |
+| RF-118 | Registrar justificativas das decisões administrativas     | M          |
+| RF-119 | Revisar decisões e contestações                           | M          |
+| RF-120 | Resolver ocorrências de adoção com confirmação pendente   | M          |
+| RF-121 | Consultar indicadores operacionais básicos                | S          |
+
+#### 4.4.3. Backlog de funcionalidades futuras
+
+**M12 — Evolução do produto**
+
+| ID     | Requisito funcional                                             | Prioridade |
+| ------ | --------------------------------------------------------------- | ---------- |
+| RF-122 | Disponibilizar cadastro de outras espécies                      | W          |
+| RF-123 | Reconhecer características de animais por imagens utilizando IA | W          |
+| RF-124 | Gerar sugestões de descrições e tags                            | W          |
+| RF-125 | Recomendar animais compatíveis utilizando IA                    | W          |
+| RF-126 | Disponibilizar formulário avançado de compatibilidade           | W          |
+| RF-127 | Oferecer sugestões diárias de animais                           | W          |
+| RF-128 | Disponibilizar publicidade na galeria                           | W          |
+| RF-129 | Apresentar publicidade dispensável na finalização da adoção     | W          |
+| RF-130 | Disponibilizar assinaturas premium                              | W          |
+| RF-131 | Oferecer experiência sem anúncios                               | W          |
+| RF-132 | Disponibilizar filtros avançados                                | W          |
+| RF-133 | Disponibilizar ferramentas avançadas de gestão                  | W          |
+| RF-134 | Gerenciar parcerias e patrocínios                               | W          |
+| RF-135 | Receber contribuições financeiras voluntárias                   | W          |
+| RF-136 | Implementar programa de apoio aos protetores verificados        | W          |
+| RF-137 | Verificar documentalmente a identidade dos usuários             | W          |
+| RF-138 | Disponibilizar selos de verificação institucional               | W          |
+| RF-139 | Disponibilizar página pública de impacto social                 | W          |
+| RF-140 | Disponibilizar galeria de adoções bem-sucedidas                 | W          |
+| RF-141 | Disponibilizar módulo de animais perdidos e encontrados         | W          |
+| RF-142 | Disponibilizar funcionalidades relacionadas a resgates          | W          |
+| RF-143 | Disponibilizar campanhas e oportunidades de voluntariado        | W          |
+| RF-144 | Permitir envio de fotografias e documentos pelo chat            | W          |
+| RF-145 | Permitir envio de mensagens de áudio                            | W          |
+| RF-146 | Disponibilizar chamadas de voz e vídeo                          | W          |
+| RF-147 | Analisar interações suspeitas utilizando IA                     | W          |
+| RF-148 | Disponibilizar lembretes automáticos pós-adoção                 | W          |
+| RF-149 | Disponibilizar agenda de visitas                                | W          |
+| RF-150 | Disponibilizar relatórios de acompanhamento                     | W          |
+| RF-151 | Disponibilizar histórico veterinário pós-adoção                 | W          |
+| RF-152 | Disponibilizar feedback privado entre usuários                  | W          |
+| RF-153 | Disponibilizar indicadores de confiança                         | W          |
+| RF-154 | Gerar automaticamente termos de responsabilidade                | W          |
+| RF-155 | Permitir assinatura eletrônica de termos                        | W          |
+| RF-156 | Disponibilizar gestão de equipes para organizações              | W          |
+| RF-157 | Disponibilizar aplicativo mobile nativo                         | W          |
+| RF-158 | Expandir a atuação para outras regiões do Brasil                | W          |
+
+#### 4.4.4. Requisitos não funcionais
+
+| ID      | Categoria        | Requisito                                              | Prioridade |
+| ------- | ---------------- | ------------------------------------------------------ | ---------- |
+| RNF-001 | Usabilidade      | Interface intuitiva e de fácil navegação               | M          |
+| RNF-002 | Responsividade   | Compatibilidade com computadores, tablets e celulares  | M          |
+| RNF-003 | Acessibilidade   | Interface acessível a pessoas com deficiência          | M          |
+| RNF-004 | Segurança        | Proteção das credenciais de acesso                     | M          |
+| RNF-005 | Segurança        | Controle de acesso às funcionalidades e informações    | M          |
+| RNF-006 | Privacidade      | Proteção dos dados pessoais dos usuários               | M          |
+| RNF-007 | Conformidade     | Adequação à legislação aplicável, incluindo a LGPD     | M          |
+| RNF-008 | Integridade      | Preservação da consistência dos registros de adoção    | M          |
+| RNF-009 | Rastreabilidade  | Registro de operações administrativas relevantes       | M          |
+| RNF-010 | Confiabilidade   | Prevenção de duplicidades e operações inconsistentes   | M          |
+| RNF-011 | Desempenho       | Tempo de resposta adequado durante a navegação         | M          |
+| RNF-012 | Disponibilidade  | Disponibilidade adequada para utilização pública       | M          |
+| RNF-013 | Recuperação      | Possibilidade de recuperação de dados em caso de falha | M          |
+| RNF-014 | Manutenibilidade | Facilidade de manutenção e evolução do sistema         | M          |
+| RNF-015 | Escalabilidade   | Possibilidade de expansão progressiva                  | S          |
+| RNF-016 | Transparência    | Clareza sobre regras, privacidade e moderação          | M          |
+| RNF-017 | Retenção         | Política de armazenamento e exclusão de dados          | M          |
+| RNF-018 | Compatibilidade  | Funcionamento nos principais navegadores web           | M          |
+
+As metas mensuráveis de desempenho, disponibilidade, acessibilidade e recuperação serão definidas posteriormente.
+
+#### 4.4.5. Resumo quantitativo
+
+| Categoria                    | Quantidade |
+| ---------------------------- | ---------: |
+| Requisitos funcionais        |        158 |
+| Requisitos não funcionais    |         18 |
+| Total                        |        176 |
+| Must have                    |        132 |
+| Should have                  |          7 |
+| Could have                   |          0 |
+| Won't have                   |         37 |
+| Requisitos associados ao MVP |        139 |
+
+#### 4.4.6. Ordem conceitual de desenvolvimento
+
+1. Fundação: contas, autenticação, perfis e permissões (M01–M02).
+2. Vitrine: cadastro de animais, galeria, filtros e favoritos (M03–M04).
+3. Conexão: interesses e matches (M05).
+4. Comunicação: chat e notificações (M06, M09).
+5. Adoção responsável: seleção, termo, confirmação e devolução (M07).
+6. Proteção e acompanhamento: pós-adoção, denúncias e administração (M08, M10–M11).
+7. Validação e lançamento: testes integrados e revisão de segurança e privacidade.
+
+Esta ordem é conceitual, não um cronograma ou uma arquitetura. Segurança e privacidade deverão ser trabalhadas desde o primeiro ciclo.
+
+## Encerramento do passo 1 e pendências
+
+Os tópicos 1.1–1.6 e 4.1–4.4 estão concluídos conceitualmente, com escopo e prioridades aprovados. O tópico 1.7 está adiado. Esta versão estabelece a referência de produto; não comprova viabilidade técnica, financeira ou jurídica, nem implementação.
+
+- Validação jurídica das regras para menores, tratamento de dados, moderação de mensagens, retenção e modelo de termo de responsabilidade.
+- Definição do responsável operacional pela moderação, procedimentos de contestação, frequência de solicitações pós-adoção e mecanismos contra assédio.
+- Critérios de aceitação, dependências e metas mensuráveis dos requisitos; dimensionamento do esforço e validação da viabilidade do MVP.
+- Tecnologias, modelo de dados, endpoints e telas indispensáveis: passo 2.
+- Capítulos 2, 3, 5, 6 e 7 do sumário geral: etapas posteriores, incluindo planejamento, métricas, testes e referências. As afirmações de contexto sobre abandono animal ainda não foram fundamentadas por pesquisa bibliográfica neste documento.
+- Preços, percentuais de reinvestimento, critérios de verificação e monetização: evolução futura.
+
+Novas funcionalidades deverão ser registradas para avaliação de prioridade, evitando expansão não planejada do MVP.
